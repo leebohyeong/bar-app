@@ -13,7 +13,7 @@ type CartContextValue = {
 
 const CartContext = createContext<CartContextValue | null>(null);
 
-const CART_KEY = "cafe-cart";
+const CART_KEY = "bar-cart";
 
 function loadCart(): CartItem[] {
   const saved = localStorage.getItem(CART_KEY);
